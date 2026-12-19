@@ -16,7 +16,7 @@ Beginner Python tool that analyzes a DNA sequence from a FASTA file.
 - Sequence: [ SARS-CoV-2 pdb|6XRZ|A]
 - Length: 88 bp
 - GC content: 51.14 %
-![Analysis plot](dna analysis.png)
+![Analysis plot](image.png)
 
 ## Tools
 Python, Biopython, matplotlib
